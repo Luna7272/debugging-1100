@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+     <!-- the style sheet link was given the wrong file. The file given has a different name than the actual css file. given correct name of "style.css" -->
+<link rel="stylesheet" href="style.css">
+
+
+    <title>Debugging 101</title>
+  </head>
+  <body>
+
+
+
+ <!-- attribute was misspelled in the style code and was fixed -->
+    <div class="container">
+      <h1>Welcome to Debugging 101!</h1>
+     Let's learn how to debug our code.</p>
+    </div>
+
+
+    <input type="text" id="output" placeholder="This is an output"/>
+
+
+ <!-- was missing an end tag for both the div attribute and paragraph attribute -->
+<div>
+  <p>This is a paragraph inside a div.</p>
+  </div>
+
+
+
+ <!-- the style was written as "style: color: red" wich does not work, there is supposed to be an "=" after the style instead of a ":" and "color: red" is supposed to be in quotations-->
+<p style="color: red";>This text is red.</p>
+
+
+
+ <!-- the class attributes name is wrong, it is missing an a in "class"-->
+<div class="container">Hello World</div>
+
+
+
+<!-- Incorrect: Loading HTTP resource on an HTTPS page -->
+<!-- update this image to http://placehold.co/400x400 -->
+ <!-- the specified image does not work and has been replaced with a working image -->
+<img src="http://placehold.co/400x400" alt="Example Image">
+<!-- Console error: Mixed Content: The page was loaded over HTTPS, but requested an insecure image -->
+
+
+
+    <!-- include the JS file in the src string below this line -->
+    <script src="index.js"></script>
+  </body>
+</html>

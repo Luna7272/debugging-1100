@@ -1,0 +1,32 @@
+/* the font-size text has one too many es, it's supposed to be "larger" not "largeer" */
+p {
+  font-size: larger;
+}
+
+h1 {
+  /* font size is missing the dash between "font" and "size" */
+  font-size: 23xp;
+  color: purple;
+}
+/* attribute name is spelt wrong, supposed to be "container" not "contianer" and */
+.container {
+  /* the color attribute is spelt "colro" instead of the proper spelling of "color" */
+  color: red;
+  width: 500px;
+  height: 500px;
+  /* background should be the same as #output */
+  /* the color listed does not exsist and is supposed to be "#000" the same color as the output color*/
+  background-color: #000;
+}
+
+#output {
+  color: #000;
+  font-size: 16px;
+  font-weight: bold;
+  text-align: center;
+  margin-top: 20px;
+  /* padding was misspelled, being spelled as "pudding"  */
+  padding: 10px;
+  border: 1px solid #000;
+  background-color: #f0f0f0;
+}
